@@ -1,0 +1,17 @@
+{
+  //"ClientID": "8cb44f94-2f3b-4e8b-85e5-42ae84beecf1",
+  //"SecretKey": "ALpe8wvePDFPh1FvLq8WIl1wm9OgF3gT9dfcxfCQdPE9K_9eVWbtWEqOaUvKNrzDNxn3fVpmkJJTZfj5bBl4qo4",
+  //"Cache_Key_Walmart_Token": "token",
+
+
+  ////2店
+  //"ClientID": "2b045159-09bb-4123-b22d-bb6597334747",
+  //"SecretKey": "MIICdwIBADANBgkqhkiG9w0BAQEFAASCAmEwggJdAgEAAoGBAKDy2oMbraJtC+IQmPJO7TojqbZrOiJXa2/mU+ximjOOFODyg6uyCCU31Q7y1wcayDho+l8rSKlKOZ426rMjGslK+CWEa3Lp6rNby1Sg3B5B9yBGbTaZCjb1Ci0KK5YJZqJyj1oe2/tI2WIuOYAeP0Eo+h+Dc6Xmcm2Pnzb4HfR1AgMBAAECgYBfrqCLCvxZsHw9A+L5QkSzqJnvMaXY3qGnX4WK5T+I4LG23VW7z9YZ0ixee62rspdPOdGGnGPRCKhiT4GNx5PXHO080/Rb3Jbn8UccNUeDUMlqgeZ+Vyw3HDDDisDGi+t9HmZU6zFV7S1DzIafzUCV4WQM1aNOvLKWx/LFpW4vDQJBAO0nTtaxOhrRr01W+C4vnrr9npk9dpi0nS/845GJlvg+VRPTu9kwWPaLlnJmkWJ2v+LSQMJp8K5PJbt09hIclUcCQQCtvThdEjlhhtWnNY4xI8c7JO4hRUYhcmlE2INa/znFe5XTWlFQH2pFMbMlyVL2oKw0/K37ZCGLGoMcx87KcvZjAkADDO1jr5XqwGW73fGFTpGBIEAJApRi9HfNJTicJ6Psf4jCn4ecDJYoXbVKtW0LUjG3rjKtDYXOCDCZD7EWnI2DAkEAoKHvJ9X+qZYRmcxhUDulK6DEboxu/+OZQqbwI8UP8++EoenCflLdXWZLHWebRh1duovYjDKS9NqpWIXAQtuxwwJBAOgaMjREgomboxgQP9ohwfCZfeuurPZUxjiwt5zxMhf7vGmiaBhNLtiCmbLTT/WgSliR5uw+TMW1h0G0JzqaKE4=",
+  //"Cache_Key_Walmart_Token": "token"
+
+
+    //3店
+  "ClientID": "2f2dc6b5-ebcf-4703-98aa-695c604f6b8a",
+  "SecretKey": "AIZcsR9xiU_CXoZCHX9Skr06gnX8egcXr2ppcw80QSMtn5B1mJnBuetW5YJFj6jDvZrKN7mjQ66_79fAIuAqAIM",
+  "Cache_Key_Walmart_Token": "test_token3"
+}
